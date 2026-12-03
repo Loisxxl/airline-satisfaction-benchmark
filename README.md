@@ -16,5 +16,5 @@ pytorch-tabnet==4.1.0
 torch 建议单独安装 CPU 构建，避免拉取 CUDA 依赖：
 pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 torch==2.15.0
-# 三、实验代码：code-airline
+# 三、实验代码：airline.py
 单次完整实验约10小时+
