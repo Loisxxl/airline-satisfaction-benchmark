@@ -1,0 +1,14 @@
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+xgboost==3.4.2
+shap==0.52.0
+pytorch-tabnet==4.1.0
+
+# torch 建议单独安装 CPU 构建
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
